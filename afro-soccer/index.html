@@ -26,7 +26,7 @@
 
   <h1>Privacy Policy — Afro Soccer</h1>
   <p class="meta">
-    Effective: November 24, 2026 &nbsp;·&nbsp;
+    Effective: December 9, 2026 &nbsp;·&nbsp;
     Operated by Adiel Labs &nbsp;·&nbsp;
     <a href="mailto:bogalehabtama@gmail.com">bogalehabtama@gmail.com</a>
   </p>
@@ -42,8 +42,8 @@
 
   <h2>What We Collect</h2>
   <p>
-    <strong>Nothing, unless you turn on match notifications or vote on a
-    match.</strong> Browsing fixtures, tables and scorers sends no information
+    <strong>Nothing, unless you turn on match notifications, vote on a
+    match or write in a match chat.</strong> Browsing fixtures, tables and scorers sends no information
     about you to us. The app asks our server for football data; it never tells
     it who is asking.
   </p>
@@ -83,12 +83,18 @@
     Votes are kept with the match, so its totals stay the same afterwards.
   </p>
   <p>
+    If you <strong>write in a match chat</strong>, what is sent and kept is
+    described under <a href="#chat">The Match Chat</a>.
+  </p>
+  <p>
     That is the complete list of what reaches us. We do not collect your name,
     email address, phone number, contacts, location, advertising identifier or
     payment details. The app contains <strong>no analytics and no
     crash-reporting software</strong>. The advertisements are the one part of
-    the app that sends data to a third party; that data goes to Google, not to
-    us, as described in the next section.
+    the app that sends data straight to a third party; that data goes to
+    Google, not to us, as described in the next section. Chat messages are
+    passed by our server to an AI service to be checked, as described under
+    <a href="#chat">The Match Chat</a>.
   </p>
 
   <hr />
@@ -133,10 +139,93 @@
 
   <hr />
 
+  <h2 id="chat">The Match Chat</h2>
+  <p>
+    Each match has a live chat, open from 30 minutes before kick-off until 30
+    minutes after full time. Joining it is optional and needs no account. Each
+    of our apps has its own chats.
+  </p>
+  <p>If you join and write in a chat, the app sends our server:</p>
+  <ul>
+    <li>
+      <strong>The nickname you choose.</strong> It is shown next to your
+      messages with a four-character tag, such as <code>#3fa1</code>, that tells
+      people with the same nickname apart.
+    </li>
+    <li>
+      <strong>Your messages.</strong> Everyone in that match's chat in this app
+      can read them.
+    </li>
+    <li>
+      <strong>The random identifier the app created for itself</strong>, the
+      same one used for votes. Our server stores only a one-way hash of it.
+    </li>
+    <li>
+      <strong>Your phone's Android ID</strong>: an identifier Android gives each
+      app separately on each phone. It is not your advertising ID, your phone
+      number or your IMEI. Our server never stores it as sent, only a keyed
+      hash of it, so that a ban for breaking the chat rules still applies if the
+      app's data is cleared.
+    </li>
+    <li>If you <strong>report a message</strong>, the fact that you reported it.</li>
+  </ul>
+  <p>
+    <strong>Automatic checking.</strong> Every message and nickname is checked
+    automatically before anyone else sees it. Some are decided by fixed rules
+    on our server; links and phone numbers, for example, are never shown. The
+    others, and any message that is reported, are sent by our server to
+    <strong>Anthropic's Claude AI service</strong>, which decides whether they
+    break the chat rules. Anthropic receives only the text being checked, the
+    name of the match and, for a reported message, up to five messages before
+    it with their nicknames. It never receives your identifiers. Anthropic
+    processes this for us under its commercial terms, which do not allow it to
+    train its models on this data; see <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic's Privacy Policy</a>. So that the same words are
+    not checked twice, the verdict on a text is kept for 30 days under a
+    one-way hash of the text, not with who wrote it.
+  </p>
+  <p>
+    <strong>Rules and enforcement.</strong> The chat's rules are shown before
+    you join. A message that breaks them is not shown to anyone else. The
+    first time brings a warning, unless the message is hateful, threatening,
+    sexual or shares someone's private details; further breaches bring bans
+    from the chat of 1 hour, 24 hours, 7 days and finally for good. A ban is kept against the
+    hashed Android ID and affects only the chat.
+  </p>
+  <p><strong>How long it is kept:</strong></p>
+  <ul>
+    <li>
+      Messages are deleted within minutes of the chat closing, 30 minutes after
+      full time (4 hours after kick-off at the latest).
+    </li>
+    <li>
+      Messages that were blocked or reported are kept hidden for up to 7 days,
+      so that reports and bans can be checked, and then deleted together with
+      the reports.
+    </li>
+    <li>
+      Your nickname, the hashed identifiers and counts of your messages and
+      reports are kept while you use the chat, and deleted 12 months after you
+      last used it. A ban for good is kept as long as the chat exists, as a
+      keyed hash only.
+    </li>
+    <li>
+      Daily totals (how many messages were shown, blocked and reported, how
+      many bans, and the busiest chats), with nothing about who wrote what, are
+      kept for 90 days for a daily report to the operator.
+    </li>
+  </ul>
+  <p>
+    Messages in the chat are written by other people, not by Adiel Labs. Press
+    and hold any message to report it.
+  </p>
+
+  <hr />
+
   <h2>What Stays On Your Device</h2>
   <ul>
     <li>The clubs you follow and the last notification token registered, saved in the app's own local settings.</li>
-    <li>The random identifier used for votes, and your own picks, so the app can show how you voted.</li>
+    <li>The random identifier used for votes and the chat, and your own picks, so the app can show how you voted.</li>
+    <li>Your chat nickname and tag, if you joined a match chat.</li>
     <li>Your display settings, such as light or dark mode.</li>
     <li>A cache of recently viewed football data, so the app opens quickly and works on a poor connection.</li>
     <li>The next match shown by the home-screen widget, if you add one.</li>
@@ -151,12 +240,14 @@
   <h2>How We Use It</h2>
   <p>
     Solely to send the match alerts you asked for — kick-off, goals and
-    full-time for the clubs you follow — and to count fans' votes on a match.
+    full-time for the clubs you follow — to count fans' votes on a match, and
+    to run the match chat and keep it within its rules.
     We do not profile you and do not analyse your use of the app.
   </p>
   <p>
     We do not sell, rent or trade your information, and we do not share it with
-    anyone except the service that delivers the notification, described next.
+    anyone except the services described next: the one that delivers
+    notifications, and the AI service that checks chat messages.
     The data used for advertising is collected by Google directly, as described
     above, and never passes through us.
   </p>
@@ -177,6 +268,12 @@
   <p>
     <strong>Google (AdMob)</strong> serves the advertisements, as described
     under <a href="#advertising">Advertising</a>.
+  </p>
+  <p>
+    <strong>Anthropic (Claude)</strong> checks chat messages and nicknames, as
+    described under <a href="#chat">The Match Chat</a>. It receives text from
+    our server, never anything from your device directly. See
+    <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic's Privacy Policy</a>.
   </p>
   <p>
     <strong>Club crests, competition logos and article images</strong> are
@@ -211,7 +308,8 @@
     Our hosting provider keeps ordinary web-server access logs — IP address,
     time and the address requested — for a short period, as every web server
     does. They are used to diagnose faults and to stop abuse, they are not
-    linked to your notification token, your votes or the clubs you follow, and
+    linked to your notification token, your votes, your chat messages or the
+    clubs you follow, and
     they are not used to build any profile.
   </p>
 
@@ -237,6 +335,12 @@
       the record at that point.
     </li>
     <li>
+      <strong>The chat:</strong> your messages are deleted soon after each
+      match, and everything else 12 months after you last used the chat. To have your
+      chat details deleted sooner, email us your nickname and a match you wrote
+      in.
+    </li>
+    <li>
       <strong>By email:</strong> write to
       <a href="mailto:bogalehabtama@gmail.com">bogalehabtama@gmail.com</a> and we will delete the record. Because
       we hold nothing that identifies you personally, please include the club
@@ -255,14 +359,17 @@
     advertising ID</strong> and to Android's privacy-preserving ad services;
     these are not shown as prompts, and you control them in your phone's ad
     settings as described above. The app does not request contacts, camera,
-    microphone, photos, files or location.
+    microphone, photos, files or location. The match chat needs no extra
+    permission.
   </p>
 
   <hr />
 
   <h2>Children</h2>
   <p>
-    Afro Soccer is a general-audience app and is not directed at children.
+    Afro Soccer is a general-audience app and is not directed at children. Its
+    match chat is checked automatically, as described under
+    <a href="#chat">The Match Chat</a>.
     Its ads are restricted to content suitable for a general audience. We do
     not knowingly collect information from children. If you believe a child's
     information reached us, contact
@@ -274,9 +381,10 @@
   <h2>Security</h2>
   <p>
     All communication between the app and our server uses HTTPS. Notification
-    tokens and vote identifiers are sent in the body of a request rather than
-    in a URL, so that they do not end up in access logs, and are stored on a
-    server that only Adiel Labs can reach.
+    tokens and vote and chat identifiers are sent in the body of a request
+    rather than in a URL, so that they do not end up in access logs, and are stored on a
+    server that only Adiel Labs can reach. Phone identifiers are stored only
+    as keyed hashes.
   </p>
 
   <hr />
